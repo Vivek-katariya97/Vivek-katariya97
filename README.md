@@ -29,4 +29,4 @@
 **ML:** scikit-learn · XGBoost · Pandas · NumPy
 
 ## 📫 Contact
-[LinkedIn](https://linkedin.com/in/vivek-katariya) · katariya.vivek97@gmail.com
+[LinkedIn](https://www.linkedin.com/in/vivek-katariya-/) · katariya.vivek97@gmail.com
