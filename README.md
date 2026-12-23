@@ -11,13 +11,13 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**AI PR Review Agent**](https://github.com/Vivek-katariya97/pr-review-agent) | Multi-agent pipeline that reviews GitHub PRs and returns line-level comments with severity, fixes and a summary | FastAPI, LangChain, Groq, GitHub API, Docker, CI |
-| [**Hallucination-Controlled RAG Chatbot**](https://github.com/Vivek-katariya97/Hallucination-Controlled-RAG-Chatbot) | Answers only from retrieved documents and refuses when retrieval confidence is low | Python, scikit-learn, prompt engineering |
-| [**ML Model Deployment API**](https://github.com/Vivek-katariya97/ML-Model-Deployment-with-FastAPI-Docker) | REST API serving ML predictions with input validation, containerized with Docker | FastAPI, Pydantic, Docker, scikit-learn |
+| [**LLM Gateway**](https://github.com/Vivek-katariya97/llm-gateway) | One OpenAI-compatible API for several LLM providers, with automatic fallback, caching, rate limits and cost tracking | FastAPI, Redis, Docker, CI |
+| [**AI PR Review Agent**](https://github.com/Vivek-katariya97/pr-review-agent) | Multi-agent pipeline that reviews GitHub PRs and returns line-level comments with severity, fixes and a summary | FastAPI, LangChain, Groq, Docker, CI |
+| [**RAG Document Q&A**](https://github.com/Vivek-katariya97/RAG-Based-Document-Question-Answering-System) | Chat with PDFs and get page-level citations. 90% hit@3 on 500 Wikipedia passages, and refuses when the answer isn't there | LangChain, FAISS, Streamlit, Groq |
+| [**End-to-End ML Pipeline**](https://github.com/Vivek-katariya97/End-to-End-Machine-Learning-Pipeline) | Predicts purchases from 12K shopping sessions. 0.93 ROC-AUC on held-out data, with ablation and error analysis | scikit-learn, XGBoost, Streamlit, Docker |
 
 ## 🛠️ Currently building
-- **RAG evaluation platform:** hybrid search, reranking, RAGAS scores and tracing, with CI that fails when quality drops
-- **Production LLM gateway:** multi-provider routing, caching, rate limiting and cost tracking
+- **Enterprise AI agent:** plans tasks, queries SQL, calls APIs and asks for human approval, using LangGraph and MCP
 
 ## 🧰 Tech stack
 
