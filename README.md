@@ -11,13 +11,14 @@
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**AI Operations Agent**](https://github.com/Vivek-katariya97/ops-agent) | Queries SQL, follows company policies and asks a person before every change. Completed 49 of 50 scored tasks on held-out data | LangGraph, MCP, Streamlit, Docker, CI |
 | [**LLM Gateway**](https://github.com/Vivek-katariya97/llm-gateway) | One OpenAI-compatible API for several LLM providers, with automatic fallback, caching, rate limits and cost tracking | FastAPI, Redis, Docker, CI |
 | [**AI PR Review Agent**](https://github.com/Vivek-katariya97/pr-review-agent) | Multi-agent pipeline that reviews GitHub PRs and returns line-level comments with severity, fixes and a summary | FastAPI, LangChain, Groq, Docker, CI |
 | [**RAG Document Q&A**](https://github.com/Vivek-katariya97/RAG-Based-Document-Question-Answering-System) | Chat with PDFs and get page-level citations. 90% hit@3 on 500 Wikipedia passages, with safeguards that cut unsupported answers from 85% to 35% in a 40-question test | LangChain, FAISS, Streamlit, Groq |
 | [**End-to-End ML Pipeline**](https://github.com/Vivek-katariya97/End-to-End-Machine-Learning-Pipeline) | Predicts purchases from 12K shopping sessions. 0.93 ROC-AUC on held-out data, with ablation and error analysis | scikit-learn, XGBoost, Streamlit, Docker |
 
 ## 🛠️ Currently building
-- **Enterprise AI agent:** plans tasks, queries SQL, calls APIs and asks for human approval, using LangGraph and MCP
+- **LLM evaluation tool:** runs test sets against prompts and models, scores the answers and fails CI when quality drops
 
 ## 🧰 Tech stack
 
