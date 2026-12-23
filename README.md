@@ -22,9 +22,9 @@
 
 ## 🧰 Tech stack
 
-**AI / LLM:** LangChain · LLM agents · RAG · Prompt engineering · Embeddings · Hugging Face · OpenAI API · PyTorch · TensorFlow
+**AI / LLM:** LangGraph · LangChain · MCP · LLM agents · RAG · Prompt engineering · Embeddings · Hugging Face · OpenAI API · PyTorch · TensorFlow
 **Vector DBs:** FAISS · ChromaDB
-**Backend & MLOps:** Python · FastAPI · Flask · REST APIs · Docker · GitHub Actions · SQL
+**Backend & MLOps:** Python · FastAPI · Flask · REST APIs · Docker · Redis · GitHub Actions · SQL
 **ML:** scikit-learn · XGBoost · Pandas · NumPy
 
 ## 📫 Contact
