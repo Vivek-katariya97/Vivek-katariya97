@@ -2,6 +2,10 @@
 
 **AI Engineer** building LLM agents, RAG pipelines and the backend systems around them.
 
+### 🧠 [Explore my portfolio: a living 3D brain made of my real work](https://vivek-katariya97.github.io)
+
+[![A glowing 3D brain with my projects as regions](https://vivek-katariya97.github.io/preview.jpg)](https://vivek-katariya97.github.io)
+
 - 🏢 AI Engineer Intern at **Mastek** (Apr–Oct 2026): shipped **5 production AI agents** on Oracle Fusion AI Studio. One of them cut a manual process from **3 days to 3 minutes**.
 - 🔌 Integrated **20 REST APIs** and LLM toolchains into enterprise agent workflows, with RAG over vector databases for context-aware answers.
 - 🎓 B.E. Computer Science, Noble University (2026), CGPA 8.31
